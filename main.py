@@ -15,6 +15,19 @@ Why this line, against the judge brief:
   small, seen thing, and "too proud to ask" is the confession -- the
   purchase is really about pride, not footwear.
 - Short on purpose: 118 characters, so the size tie-break stays small.
+
+Sparring (three candidates, judged against the brief):
+- A (135 chars): steak dinner for dad, "he spent twenty years skipping
+  his own birthdays so I could have mine" -- strong turn, but the
+  birthday-sacrifice image is a familiar trope and it runs 17 chars
+  longer than the winner.
+- C (141 chars): $97 LEGO set for the kid, build it together past
+  bedtime -- warm and concrete, but catalogue-circling is a common
+  image and it is the longest of the three.
+- B (118 chars, chosen): the shortest, and the only one whose honest
+  detail is a seen thing ("soles flap when it rains") rather than a
+  sentiment; "too proud to ask" lands the confession in the last
+  four words.
 """
 
 import os
